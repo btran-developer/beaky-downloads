@@ -8,7 +8,7 @@
 
 Copy as you always do. When you want something from earlier, press **Control Command V**, pick it, and press **Return**. Beaky pastes it where you were typing.
 
-When Beaky recognizes a password or key, as in the picture, it hides it in the list, never saves it to disk, and forgets it after a minute.
+When Beaky recognizes a password or key, as in the picture, it hides it in the list, never saves it to disk, and forgets it after a minute. If it misses one, right-click the copy and choose **This is a secret**.
 
 ## What it does
 
@@ -50,11 +50,11 @@ Run `shasum -a 256 ~/Downloads/Beaky.dmg` in Terminal, and compare the result wi
 ## Privacy
 
 - **Your copies stay on your Mac.** There is no account, no cloud and no tracking. Your history is in an encrypted file.
-- **Secrets are not saved.** Passwords and keys that Beaky recognizes never go into that file. Copies that a password manager marks as private are not kept at all.
+- **Secrets are not saved.** Passwords and keys that Beaky recognizes never go into that file. Copies that a password manager marks as private are not kept at all, and you can name apps whose copies Beaky should never keep.
 - **Beaky has no internet access.** macOS blocks it. A separate helper asks GitHub once a week whether there is a new version. GitHub then sees your internet address, as with any website. You can switch this off in Settings.
 - **You choose what leaves.** That is a copy you paste somewhere, or copies you put on the agent tray for a coding agent to read.
 
-**What Beaky can't do:** the Mac's own clipboard is open to other apps. A password you copy sits there as plain text until Beaky clears it, up to a minute later, or you copy something else. Beaky shortens that time but can't hide the password while it is there.
+**What Beaky can't do:** the Mac's own clipboard is open to other apps. Beaky marks a password it recognizes as private there, keeps it off your other devices, and clears it within a minute. Until then, an app that ignores the mark can still read it. To close most of that gap, switch on **Only Beaky can paste secrets** in Settings. Beaky then takes a password off the clipboard right after you copy it, and you paste it with Control Command V.
 
 ## Remove it
 

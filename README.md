@@ -10,6 +10,8 @@ Copy as you always do. When you want something from earlier, press **Control Com
 
 When Beaky recognizes a password or key, as in the picture, it hides it in the list, never saves it to disk, and forgets it after a minute. If it misses one, right-click the copy and choose **This is a secret**.
 
+For something you paste often, such as your home address, press **Command R** and give the copy a name. Beaky then keeps it, and it comes first when you type that name.
+
 ## What it does
 
 <table>
